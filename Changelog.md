@@ -2,6 +2,14 @@
 
 ## October
 
+### 13
+
+#### Launched TakeMeThere
+
+- https://script.gs/url-shortener-powered-by-google-apps-script/
+- https://www.producthunt.com/posts/take-me-there-2
+- https://dev.to/schoraria911/build-a-url-shortening-service-using-google-apps-script-3ple
+
 ### 21
 
 #### Added validation for long URL
